@@ -1,0 +1,3947 @@
+{
+  "version": "1.0.0",
+  "designSystems": [
+    {
+      "id": "agentic",
+      "name": "Agentic",
+      "category": "Themed & Unique",
+      "description": "Bundled Open Design package for Agentic, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 82348
+    },
+    {
+      "id": "airbnb",
+      "name": "Airbnb",
+      "category": "E-Commerce & Retail",
+      "description": "Bundled Open Design package for Airbnb, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 173825
+    },
+    {
+      "id": "airtable",
+      "name": "Airtable",
+      "category": "Design & Creative",
+      "description": "Bundled Open Design package for Airtable, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 109662
+    },
+    {
+      "id": "ant",
+      "name": "Ant",
+      "category": "Professional & Corporate",
+      "description": "Bundled Open Design package for Ant, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 82545
+    },
+    {
+      "id": "apple",
+      "name": "Apple",
+      "category": "Media & Consumer",
+      "description": "Bundled Open Design package for Apple, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 133872
+    },
+    {
+      "id": "application",
+      "name": "Application",
+      "category": "Professional & Corporate",
+      "description": "Bundled Open Design package for Application, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 82545
+    },
+    {
+      "id": "arc",
+      "name": "Arc Browser",
+      "category": "Productivity & SaaS",
+      "description": "Bundled Open Design package for Arc Browser, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 102352
+    },
+    {
+      "id": "artistic",
+      "name": "Artistic",
+      "category": "Creative & Artistic",
+      "description": "Bundled Open Design package for Artistic, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 82155
+    },
+    {
+      "id": "atelier-zero",
+      "name": "Atelier Zero",
+      "category": "Editorial \u00b7 Studio",
+      "description": "Bundled Open Design package for Atelier Zero, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 92894
+    },
+    {
+      "id": "bento",
+      "name": "Bento",
+      "category": "Layout & Structure",
+      "description": "Bundled Open Design package for Bento, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 82111
+    },
+    {
+      "id": "binance",
+      "name": "Binance.US",
+      "category": "Fintech & Crypto",
+      "description": "Bundled Open Design package for Binance.US, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 129000
+    },
+    {
+      "id": "bmw",
+      "name": "BMW",
+      "category": "Automotive",
+      "description": "Bundled Open Design package for BMW, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 108735
+    },
+    {
+      "id": "bmw-m",
+      "name": "BMW M",
+      "category": "Automotive",
+      "description": "Bundled Open Design package for BMW M, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 106891
+    },
+    {
+      "id": "bold",
+      "name": "Bold",
+      "category": "Bold & Expressive",
+      "description": "Bundled Open Design package for Bold, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 81890
+    },
+    {
+      "id": "brutalism",
+      "name": "Brutalism",
+      "category": "Bold & Expressive",
+      "description": "Bundled Open Design package for Brutalism, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 82197
+    },
+    {
+      "id": "bugatti",
+      "name": "Bugatti",
+      "category": "Automotive",
+      "description": "Bundled Open Design package for Bugatti, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 108163
+    },
+    {
+      "id": "cafe",
+      "name": "Cafe",
+      "category": "Creative & Artistic",
+      "description": "Bundled Open Design package for Cafe, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 82044
+    },
+    {
+      "id": "cal",
+      "name": "Cal.com",
+      "category": "Productivity & SaaS",
+      "description": "Bundled Open Design package for Cal.com, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 119567
+    },
+    {
+      "id": "canva",
+      "name": "Canva",
+      "category": "Design & Creative",
+      "description": "Bundled Open Design package for Canva, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 102769
+    },
+    {
+      "id": "cisco",
+      "name": "Cisco",
+      "category": "Backend & Data",
+      "description": "Bundled Open Design package for Cisco, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 92413
+    },
+    {
+      "id": "claude",
+      "name": "Claude (Anthropic)",
+      "category": "AI & LLM",
+      "description": "Bundled Open Design package for Claude (Anthropic), derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 115500
+    },
+    {
+      "id": "clay",
+      "name": "Clay",
+      "category": "Design & Creative",
+      "description": "Bundled Open Design package for Clay, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 96683
+    },
+    {
+      "id": "claymorphism",
+      "name": "Claymorphism",
+      "category": "Morphism & Effects",
+      "description": "Bundled Open Design package for Claymorphism, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 82396
+    },
+    {
+      "id": "clean",
+      "name": "Clean",
+      "category": "Modern & Minimal",
+      "description": "Bundled Open Design package for Clean, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 81980
+    },
+    {
+      "id": "clickhouse",
+      "name": "ClickHouse",
+      "category": "Backend & Data",
+      "description": "Bundled Open Design package for ClickHouse, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 114642
+    },
+    {
+      "id": "cohere",
+      "name": "Cohere",
+      "category": "AI & LLM",
+      "description": "Bundled Open Design package for Cohere, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 105730
+    },
+    {
+      "id": "coinbase",
+      "name": "Coinbase",
+      "category": "Fintech & Crypto",
+      "description": "Bundled Open Design package for Coinbase, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 112758
+    },
+    {
+      "id": "colorful",
+      "name": "Colorful",
+      "category": "Bold & Expressive",
+      "description": "Bundled Open Design package for Colorful, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 82063
+    },
+    {
+      "id": "composio",
+      "name": "Composio",
+      "category": "Backend & Data",
+      "description": "Bundled Open Design package for Composio, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 102336
+    },
+    {
+      "id": "contemporary",
+      "name": "Contemporary",
+      "category": "Modern & Minimal",
+      "description": "Bundled Open Design package for Contemporary, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 82261
+    },
+    {
+      "id": "corporate",
+      "name": "Corporate",
+      "category": "Professional & Corporate",
+      "description": "Bundled Open Design package for Corporate, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 82237
+    },
+    {
+      "id": "cosmic",
+      "name": "Cosmic",
+      "category": "Creative & Artistic",
+      "description": "Bundled Open Design package for Cosmic, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 82156
+    },
+    {
+      "id": "creative",
+      "name": "Creative",
+      "category": "Creative & Artistic",
+      "description": "Bundled Open Design package for Creative, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 82162
+    },
+    {
+      "id": "cursor",
+      "name": "Cursor",
+      "category": "Developer Tools",
+      "description": "Bundled Open Design package for Cursor, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 127936
+    },
+    {
+      "id": "dashboard",
+      "name": "Dashboard",
+      "category": "Professional & Corporate",
+      "description": "Bundled Open Design package for Dashboard, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 82660
+    },
+    {
+      "id": "default",
+      "name": "Neutral Modern",
+      "category": "Starter",
+      "description": "Bundled Open Design package for Neutral Modern, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 107450
+    },
+    {
+      "id": "discord",
+      "name": "Discord",
+      "category": "Productivity & SaaS",
+      "description": "Bundled Open Design package for Discord, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 96051
+    },
+    {
+      "id": "dithered",
+      "name": "Dithered",
+      "category": "Retro & Nostalgic",
+      "description": "Bundled Open Design package for Dithered, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 82115
+    },
+    {
+      "id": "doodle",
+      "name": "Doodle",
+      "category": "Creative & Artistic",
+      "description": "Bundled Open Design package for Doodle, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 82241
+    },
+    {
+      "id": "dramatic",
+      "name": "Dramatic",
+      "category": "Bold & Expressive",
+      "description": "Bundled Open Design package for Dramatic, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 82136
+    },
+    {
+      "id": "duolingo",
+      "name": "Duolingo",
+      "category": "Productivity & SaaS",
+      "description": "Bundled Open Design package for Duolingo, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 106074
+    },
+    {
+      "id": "editorial",
+      "name": "Editorial",
+      "category": "Creative & Artistic",
+      "description": "Bundled Open Design package for Editorial, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 82419
+    },
+    {
+      "id": "elegant",
+      "name": "Elegant",
+      "category": "Professional & Corporate",
+      "description": "Bundled Open Design package for Elegant, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 82157
+    },
+    {
+      "id": "elevenlabs",
+      "name": "ElevenLabs",
+      "category": "AI & LLM",
+      "description": "Bundled Open Design package for ElevenLabs, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 106622
+    },
+    {
+      "id": "energetic",
+      "name": "Energetic",
+      "category": "Bold & Expressive",
+      "description": "Bundled Open Design package for Energetic, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 82221
+    },
+    {
+      "id": "enterprise",
+      "name": "Enterprise",
+      "category": "Professional & Corporate",
+      "description": "Bundled Open Design package for Enterprise, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 82442
+    },
+    {
+      "id": "expo",
+      "name": "Expo",
+      "category": "Developer Tools",
+      "description": "Bundled Open Design package for Expo, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 100001
+    },
+    {
+      "id": "expressive",
+      "name": "Expressive",
+      "category": "Bold & Expressive",
+      "description": "Bundled Open Design package for Expressive, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 82242
+    },
+    {
+      "id": "fantasy",
+      "name": "Fantasy",
+      "category": "Creative & Artistic",
+      "description": "Bundled Open Design package for Fantasy, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 82249
+    },
+    {
+      "id": "ferrari",
+      "name": "Ferrari",
+      "category": "Automotive",
+      "description": "Bundled Open Design package for Ferrari, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 106957
+    },
+    {
+      "id": "figma",
+      "name": "Figma",
+      "category": "Design & Creative",
+      "description": "Bundled Open Design package for Figma, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 99240
+    },
+    {
+      "id": "flat",
+      "name": "Flat",
+      "category": "Modern & Minimal",
+      "description": "Bundled Open Design package for Flat, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 82032
+    },
+    {
+      "id": "framer",
+      "name": "Framer",
+      "category": "Design & Creative",
+      "description": "Bundled Open Design package for Framer, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 119741
+    },
+    {
+      "id": "friendly",
+      "name": "Friendly",
+      "category": "Creative & Artistic",
+      "description": "Bundled Open Design package for Friendly, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 82089
+    },
+    {
+      "id": "futuristic",
+      "name": "Futuristic",
+      "category": "Themed & Unique",
+      "description": "Bundled Open Design package for Futuristic, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 82146
+    },
+    {
+      "id": "github",
+      "name": "GitHub",
+      "category": "Developer Tools",
+      "description": "Bundled Open Design package for GitHub, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 98003
+    },
+    {
+      "id": "glassmorphism",
+      "name": "Glassmorphism",
+      "category": "Morphism & Effects",
+      "description": "Bundled Open Design package for Glassmorphism, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 83138
+    },
+    {
+      "id": "gradient",
+      "name": "Gradient",
+      "category": "Morphism & Effects",
+      "description": "Bundled Open Design package for Gradient, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 82371
+    },
+    {
+      "id": "hashicorp",
+      "name": "HashiCorp",
+      "category": "Backend & Data",
+      "description": "Bundled Open Design package for HashiCorp, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 120686
+    },
+    {
+      "id": "hud",
+      "name": "HUD Design System",
+      "category": "Themed & Unique",
+      "description": "Bundled Open Design package for HUD Design System, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 86061
+    },
+    {
+      "id": "huggingface",
+      "name": "Hugging Face",
+      "category": "AI & LLM",
+      "description": "Bundled Open Design package for Hugging Face, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 98210
+    },
+    {
+      "id": "ibm",
+      "name": "IBM",
+      "category": "Media & Consumer",
+      "description": "Bundled Open Design package for IBM, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 101063
+    },
+    {
+      "id": "intercom",
+      "name": "Intercom",
+      "category": "Productivity & SaaS",
+      "description": "Bundled Open Design package for Intercom, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 107144
+    },
+    {
+      "id": "kami",
+      "name": "kami (\u7d19 / \u7eb8)",
+      "category": "Editorial & Print",
+      "description": "Bundled Open Design package for kami (\u7d19 / \u7eb8), derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 129080
+    },
+    {
+      "id": "kraken",
+      "name": "Kraken",
+      "category": "Fintech & Crypto",
+      "description": "Bundled Open Design package for Kraken, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 85625
+    },
+    {
+      "id": "lamborghini",
+      "name": "Lamborghini",
+      "category": "Automotive",
+      "description": "Bundled Open Design package for Lamborghini, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 102523
+    },
+    {
+      "id": "levels",
+      "name": "Levels",
+      "category": "Layout & Structure",
+      "description": "Bundled Open Design package for Levels, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 82233
+    },
+    {
+      "id": "linear-app",
+      "name": "Linear",
+      "category": "Productivity & SaaS",
+      "description": "Bundled Open Design package for Linear, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 112961
+    },
+    {
+      "id": "lingo",
+      "name": "Lingo",
+      "category": "Creative & Artistic",
+      "description": "Bundled Open Design package for Lingo, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 82353
+    },
+    {
+      "id": "loom",
+      "name": "Loom Design System",
+      "category": "Themed & Unique",
+      "description": "Bundled Open Design package for Loom Design System, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 104919
+    },
+    {
+      "id": "lovable",
+      "name": "Lovable",
+      "category": "Developer Tools",
+      "description": "Bundled Open Design package for Lovable, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 119270
+    },
+    {
+      "id": "luxury",
+      "name": "Luxury",
+      "category": "Professional & Corporate",
+      "description": "Bundled Open Design package for Luxury, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 82260
+    },
+    {
+      "id": "mastercard",
+      "name": "Mastercard",
+      "category": "Fintech & Crypto",
+      "description": "Bundled Open Design package for Mastercard, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 108700
+    },
+    {
+      "id": "material",
+      "name": "Material",
+      "category": "Professional & Corporate",
+      "description": "Bundled Open Design package for Material, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 82428
+    },
+    {
+      "id": "meta",
+      "name": "Meta (Store)",
+      "category": "E-Commerce & Retail",
+      "description": "Bundled Open Design package for Meta (Store), derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 123498
+    },
+    {
+      "id": "minimal",
+      "name": "Minimal",
+      "category": "Modern & Minimal",
+      "description": "Bundled Open Design package for Minimal, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 82239
+    },
+    {
+      "id": "minimax",
+      "name": "MiniMax",
+      "category": "AI & LLM",
+      "description": "Bundled Open Design package for MiniMax, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 116286
+    },
+    {
+      "id": "mintlify",
+      "name": "Mintlify",
+      "category": "Productivity & SaaS",
+      "description": "Bundled Open Design package for Mintlify, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 132188
+    },
+    {
+      "id": "miro",
+      "name": "Miro",
+      "category": "Design & Creative",
+      "description": "Bundled Open Design package for Miro, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 86100
+    },
+    {
+      "id": "mission-control",
+      "name": "Mission Control Design System",
+      "category": "Developer Tools",
+      "description": "Bundled Open Design package for Mission Control Design System, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 92552
+    },
+    {
+      "id": "mistral-ai",
+      "name": "Mistral AI",
+      "category": "AI & LLM",
+      "description": "Bundled Open Design package for Mistral AI, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 106296
+    },
+    {
+      "id": "modern",
+      "name": "Modern",
+      "category": "Modern & Minimal",
+      "description": "Bundled Open Design package for Modern, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 82281
+    },
+    {
+      "id": "mongodb",
+      "name": "MongoDB",
+      "category": "Backend & Data",
+      "description": "Bundled Open Design package for MongoDB, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 112431
+    },
+    {
+      "id": "mono",
+      "name": "Mono",
+      "category": "Modern & Minimal",
+      "description": "Bundled Open Design package for Mono, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 82166
+    },
+    {
+      "id": "neobrutalism",
+      "name": "Neobrutalism",
+      "category": "Bold & Expressive",
+      "description": "Bundled Open Design package for Neobrutalism, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 82178
+    },
+    {
+      "id": "neon",
+      "name": "Neon",
+      "category": "Morphism & Effects",
+      "description": "Bundled Open Design package for Neon, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 82037
+    },
+    {
+      "id": "neumorphism",
+      "name": "Neumorphism",
+      "category": "Morphism & Effects",
+      "description": "Bundled Open Design package for Neumorphism, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 82487
+    },
+    {
+      "id": "nike",
+      "name": "Nike",
+      "category": "E-Commerce & Retail",
+      "description": "Bundled Open Design package for Nike, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 128343
+    },
+    {
+      "id": "notion",
+      "name": "Notion",
+      "category": "Productivity & SaaS",
+      "description": "Bundled Open Design package for Notion, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 112561
+    },
+    {
+      "id": "nvidia",
+      "name": "NVIDIA",
+      "category": "Media & Consumer",
+      "description": "Bundled Open Design package for NVIDIA, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 113127
+    },
+    {
+      "id": "ollama",
+      "name": "Ollama",
+      "category": "AI & LLM",
+      "description": "Bundled Open Design package for Ollama, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 123571
+    },
+    {
+      "id": "openai",
+      "name": "OpenAI",
+      "category": "AI & LLM",
+      "description": "Bundled Open Design package for OpenAI, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 97489
+    },
+    {
+      "id": "opencode-ai",
+      "name": "OpenCode",
+      "category": "AI & LLM",
+      "description": "Bundled Open Design package for OpenCode, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 109151
+    },
+    {
+      "id": "pacman",
+      "name": "Pacman",
+      "category": "Themed & Unique",
+      "description": "Bundled Open Design package for Pacman, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 84491
+    },
+    {
+      "id": "paper",
+      "name": "Paper",
+      "category": "Retro & Nostalgic",
+      "description": "Bundled Open Design package for Paper, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 82021
+    },
+    {
+      "id": "perplexity",
+      "name": "Perplexity AI",
+      "category": "AI & LLM",
+      "description": "Bundled Open Design package for Perplexity AI, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 106155
+    },
+    {
+      "id": "perspective",
+      "name": "Perspective",
+      "category": "Layout & Structure",
+      "description": "Bundled Open Design package for Perspective, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 82253
+    },
+    {
+      "id": "pinterest",
+      "name": "Pinterest",
+      "category": "Media & Consumer",
+      "description": "Bundled Open Design package for Pinterest, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 131449
+    },
+    {
+      "id": "playstation",
+      "name": "PlayStation",
+      "category": "Media & Consumer",
+      "description": "Bundled Open Design package for PlayStation, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 124347
+    },
+    {
+      "id": "posthog",
+      "name": "PostHog",
+      "category": "Backend & Data",
+      "description": "Bundled Open Design package for PostHog, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 137976
+    },
+    {
+      "id": "premium",
+      "name": "Premium",
+      "category": "Professional & Corporate",
+      "description": "Bundled Open Design package for Premium, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 82293
+    },
+    {
+      "id": "professional",
+      "name": "Professional",
+      "category": "Professional & Corporate",
+      "description": "Bundled Open Design package for Professional, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 82278
+    },
+    {
+      "id": "publication",
+      "name": "Publication",
+      "category": "Creative & Artistic",
+      "description": "Bundled Open Design package for Publication, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 82450
+    },
+    {
+      "id": "raycast",
+      "name": "Raycast",
+      "category": "Developer Tools",
+      "description": "Bundled Open Design package for Raycast, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 115689
+    },
+    {
+      "id": "refined",
+      "name": "Refined",
+      "category": "Modern & Minimal",
+      "description": "Bundled Open Design package for Refined, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 82088
+    },
+    {
+      "id": "renault",
+      "name": "Renault",
+      "category": "Automotive",
+      "description": "Bundled Open Design package for Renault, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 104071
+    },
+    {
+      "id": "replicate",
+      "name": "Replicate",
+      "category": "AI & LLM",
+      "description": "Bundled Open Design package for Replicate, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 105111
+    },
+    {
+      "id": "resend",
+      "name": "Resend",
+      "category": "Productivity & SaaS",
+      "description": "Bundled Open Design package for Resend, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 144116
+    },
+    {
+      "id": "retro",
+      "name": "Retro",
+      "category": "Retro & Nostalgic",
+      "description": "Bundled Open Design package for Retro, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 81983
+    },
+    {
+      "id": "revolut",
+      "name": "Revolut",
+      "category": "Fintech & Crypto",
+      "description": "Bundled Open Design package for Revolut, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 89910
+    },
+    {
+      "id": "runwayml",
+      "name": "Runway",
+      "category": "AI & LLM",
+      "description": "Bundled Open Design package for Runway, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 118886
+    },
+    {
+      "id": "sanity",
+      "name": "Sanity",
+      "category": "Backend & Data",
+      "description": "Bundled Open Design package for Sanity, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 102559
+    },
+    {
+      "id": "sentry",
+      "name": "Sentry",
+      "category": "Backend & Data",
+      "description": "Bundled Open Design package for Sentry, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 113830
+    },
+    {
+      "id": "shadcn",
+      "name": "Shadcn",
+      "category": "Modern & Minimal",
+      "description": "Bundled Open Design package for Shadcn, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 116644
+    },
+    {
+      "id": "shopify",
+      "name": "Shopify",
+      "category": "E-Commerce & Retail",
+      "description": "Bundled Open Design package for Shopify, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 109476
+    },
+    {
+      "id": "simple",
+      "name": "Simple",
+      "category": "Modern & Minimal",
+      "description": "Bundled Open Design package for Simple, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 82129
+    },
+    {
+      "id": "skeumorphism",
+      "name": "Skeumorphism",
+      "category": "Morphism & Effects",
+      "description": "Bundled Open Design package for Skeumorphism, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 82441
+    },
+    {
+      "id": "slack",
+      "name": "Slack",
+      "category": "Productivity & SaaS",
+      "description": "Bundled Open Design package for Slack, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 101336
+    },
+    {
+      "id": "sleek",
+      "name": "Sleek",
+      "category": "Modern & Minimal",
+      "description": "Bundled Open Design package for Sleek, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 82051
+    },
+    {
+      "id": "spacex",
+      "name": "SpaceX",
+      "category": "Media & Consumer",
+      "description": "Bundled Open Design package for SpaceX, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 109007
+    },
+    {
+      "id": "spacious",
+      "name": "Spacious",
+      "category": "Layout & Structure",
+      "description": "Bundled Open Design package for Spacious, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 82031
+    },
+    {
+      "id": "spotify",
+      "name": "Spotify",
+      "category": "Media & Consumer",
+      "description": "Bundled Open Design package for Spotify, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 102396
+    },
+    {
+      "id": "starbucks",
+      "name": "Starbucks",
+      "category": "E-Commerce & Retail",
+      "description": "Bundled Open Design package for Starbucks, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 138357
+    },
+    {
+      "id": "storytelling",
+      "name": "Storytelling",
+      "category": "Creative & Artistic",
+      "description": "Bundled Open Design package for Storytelling, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 82231
+    },
+    {
+      "id": "stripe",
+      "name": "Stripe",
+      "category": "Fintech & Crypto",
+      "description": "Bundled Open Design package for Stripe, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 147980
+    },
+    {
+      "id": "supabase",
+      "name": "Supabase",
+      "category": "Backend & Data",
+      "description": "Bundled Open Design package for Supabase, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 132371
+    },
+    {
+      "id": "superhuman",
+      "name": "Superhuman",
+      "category": "Developer Tools",
+      "description": "Bundled Open Design package for Superhuman, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 118847
+    },
+    {
+      "id": "tesla",
+      "name": "Tesla",
+      "category": "Automotive",
+      "description": "Bundled Open Design package for Tesla, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 138703
+    },
+    {
+      "id": "tetris",
+      "name": "Tetris",
+      "category": "Themed & Unique",
+      "description": "Bundled Open Design package for Tetris, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 84096
+    },
+    {
+      "id": "theverge",
+      "name": "The Verge",
+      "category": "Media & Consumer",
+      "description": "Bundled Open Design package for The Verge, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 109977
+    },
+    {
+      "id": "together-ai",
+      "name": "Together AI",
+      "category": "AI & LLM",
+      "description": "Bundled Open Design package for Together AI, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 110051
+    },
+    {
+      "id": "totality-festival",
+      "name": "Totality Festival",
+      "category": "Themed & Unique",
+      "description": "Bundled Open Design package for Totality Festival, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 88616
+    },
+    {
+      "id": "trading-terminal",
+      "name": "Trading Terminal Design System",
+      "category": "Themed & Unique",
+      "description": "Bundled Open Design package for Trading Terminal Design System, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 86217
+    },
+    {
+      "id": "uber",
+      "name": "Uber",
+      "category": "Media & Consumer",
+      "description": "Bundled Open Design package for Uber, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 107798
+    },
+    {
+      "id": "urdu",
+      "name": "Urdu Modern (Indus Script System)",
+      "category": "Editorial / Personal / Publication",
+      "description": "Bundled Open Design package for Urdu Modern (Indus Script System), derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 106865
+    },
+    {
+      "id": "vercel",
+      "name": "Vercel",
+      "category": "Developer Tools",
+      "description": "Bundled Open Design package for Vercel, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 139510
+    },
+    {
+      "id": "vibrant",
+      "name": "Vibrant",
+      "category": "Bold & Expressive",
+      "description": "Bundled Open Design package for Vibrant, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 82060
+    },
+    {
+      "id": "vintage",
+      "name": "Vintage",
+      "category": "Retro & Nostalgic",
+      "description": "Bundled Open Design package for Vintage, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 82007
+    },
+    {
+      "id": "vodafone",
+      "name": "Vodafone",
+      "category": "Media & Consumer",
+      "description": "Bundled Open Design package for Vodafone, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 111852
+    },
+    {
+      "id": "voltagent",
+      "name": "VoltAgent",
+      "category": "AI & LLM",
+      "description": "Bundled Open Design package for VoltAgent, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 105850
+    },
+    {
+      "id": "warm-editorial",
+      "name": "Warm Editorial",
+      "category": "Starter",
+      "description": "Bundled Open Design package for Warm Editorial, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 83202
+    },
+    {
+      "id": "warp",
+      "name": "Warp",
+      "category": "Developer Tools",
+      "description": "Bundled Open Design package for Warp, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 112401
+    },
+    {
+      "id": "webex",
+      "name": "Webex",
+      "category": "Productivity & SaaS",
+      "description": "Bundled Open Design package for Webex, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 91509
+    },
+    {
+      "id": "webflow",
+      "name": "Webflow",
+      "category": "Design & Creative",
+      "description": "Bundled Open Design package for Webflow, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 102162
+    },
+    {
+      "id": "wechat",
+      "name": "WeChat Design System",
+      "category": "Social & Messaging",
+      "description": "Bundled Open Design package for WeChat Design System, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 107609
+    },
+    {
+      "id": "wired",
+      "name": "WIRED",
+      "category": "Media & Consumer",
+      "description": "Bundled Open Design package for WIRED, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 103801
+    },
+    {
+      "id": "wise",
+      "name": "Wise",
+      "category": "Fintech & Crypto",
+      "description": "Bundled Open Design package for Wise, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 102099
+    },
+    {
+      "id": "x-ai",
+      "name": "xAI",
+      "category": "AI & LLM",
+      "description": "Bundled Open Design package for xAI, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 119917
+    },
+    {
+      "id": "xiaohongshu",
+      "name": "Xiaohongshu",
+      "category": "Media & Consumer",
+      "description": "Bundled Open Design package for Xiaohongshu, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 144249
+    },
+    {
+      "id": "zapier",
+      "name": "Zapier",
+      "category": "Productivity & SaaS",
+      "description": "Bundled Open Design package for Zapier, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "files": [
+        "DESIGN.md",
+        "USAGE.md",
+        "components.html",
+        "components.manifest.json",
+        "design-tokens.json",
+        "manifest.json",
+        "tailwind-v4.css",
+        "tokens.css"
+      ],
+      "size": 100072
+    }
+  ],
+  "templates": [
+    {
+      "id": "audio-jingle",
+      "name": "audio-jingle",
+      "category": "Other",
+      "description": "|",
+      "files": [
+        "SKILL.md",
+        "example.html"
+      ],
+      "size": 9215
+    },
+    {
+      "id": "blog-post",
+      "name": "blog-post",
+      "category": "Blog",
+      "description": "|",
+      "files": [
+        "SKILL.md",
+        "example.html"
+      ],
+      "size": 9637
+    },
+    {
+      "id": "clinical-case-report",
+      "name": "clinical-case-report",
+      "category": "Documents",
+      "description": "|",
+      "files": [
+        "SKILL.md",
+        "example.html"
+      ],
+      "size": 70230
+    },
+    {
+      "id": "contact-widget",
+      "name": "contact-widget",
+      "category": "Other",
+      "description": "Self-contained floating chat widget with welcome screen, social links, meeting button, and message input.",
+      "files": [
+        "SKILL.md",
+        "example.html"
+      ],
+      "size": 21499
+    },
+    {
+      "id": "critique",
+      "name": "critique",
+      "category": "Other",
+      "description": "|",
+      "files": [
+        "SKILL.md",
+        "example.html"
+      ],
+      "size": 36696
+    },
+    {
+      "id": "dashboard",
+      "name": "dashboard",
+      "category": "Dashboards",
+      "description": "|",
+      "files": [
+        "SKILL.md",
+        "example.html"
+      ],
+      "size": 9423
+    },
+    {
+      "id": "dating-web",
+      "name": "dating-web",
+      "category": "Web Pages",
+      "description": "|",
+      "files": [
+        "SKILL.md",
+        "example.html"
+      ],
+      "size": 16310
+    },
+    {
+      "id": "dcf-valuation",
+      "name": "dcf-valuation",
+      "category": "Other",
+      "description": "|",
+      "files": [
+        "SKILL.md"
+      ],
+      "size": 6226
+    },
+    {
+      "id": "digital-eguide",
+      "name": "digital-eguide",
+      "category": "Other",
+      "description": "|",
+      "files": [
+        "SKILL.md",
+        "example.html"
+      ],
+      "size": 15359
+    },
+    {
+      "id": "docs-page",
+      "name": "docs-page",
+      "category": "Web Pages",
+      "description": "|",
+      "files": [
+        "SKILL.md",
+        "example.html"
+      ],
+      "size": 9876
+    },
+    {
+      "id": "email-marketing",
+      "name": "email-marketing",
+      "category": "Email",
+      "description": "|",
+      "files": [
+        "SKILL.md",
+        "example.html"
+      ],
+      "size": 13367
+    },
+    {
+      "id": "eng-runbook",
+      "name": "eng-runbook",
+      "category": "Other",
+      "description": "|",
+      "files": [
+        "SKILL.md",
+        "example.html"
+      ],
+      "size": 15392
+    },
+    {
+      "id": "finance-report",
+      "name": "finance-report",
+      "category": "Documents",
+      "description": "|",
+      "files": [
+        "SKILL.md",
+        "example.html"
+      ],
+      "size": 15304
+    },
+    {
+      "id": "flowai-live-dashboard-template",
+      "name": "flowai-live-dashboard-template",
+      "category": "Dashboards",
+      "description": "|",
+      "files": [
+        "SKILL.md",
+        "example.html"
+      ],
+      "size": 21921
+    },
+    {
+      "id": "gamified-app",
+      "name": "gamified-app",
+      "category": "Mobile",
+      "description": "|",
+      "files": [
+        "SKILL.md",
+        "example.html"
+      ],
+      "size": 20971
+    },
+    {
+      "id": "github-dashboard",
+      "name": "github-dashboard",
+      "category": "Dashboards",
+      "description": "|",
+      "files": [
+        "SKILL.md",
+        "example.html"
+      ],
+      "size": 69501
+    },
+    {
+      "id": "guizang-ppt",
+      "name": "guizang-ppt",
+      "category": "Other",
+      "description": "\u751f\u6210\"\u7535\u5b50\u6742\u5fd7 \u00d7 \u7535\u5b50\u58a8\u6c34\"\u98ce\u683c\u7684\u6a2a\u5411\u7ffb\u9875\u7f51\u9875 PPT\uff08\u5355 HTML \u6587\u4ef6\uff09\uff0c\u542b WebGL \u6d41\u4f53\u80cc\u666f\u3001\u886c\u7ebf\u6807\u9898 + \u975e\u886c\u7ebf\u6b63\u6587\u3001\u7ae0\u8282\u5e55\u5c01\u3001\u6570\u636e\u5927\u5b57\u62a5\u3001\u56fe\u7247\u7f51\u683c\u7b49\u6a21\u677f\u3002\u5f53\u7528\u6237\u9700\u8981\u5236\u4f5c\u5206\u4eab / \u6f14\u8bb2 / \u53d1\u5e03\u4f1a\u98ce\u683c\u7684\u7f51\u9875 PPT\uff0c\u6216\u63d0\u5230\"\u6742\u5fd7\u98ce PPT\"\u3001\"horizontal swipe deck\"\u3001\"editorial magazine\"\u3001\"e-ink presentation\"\u65f6\u4f7f\u7528\u3002",
+      "files": [
+        "LICENSE",
+        "README.en.md",
+        "README.md",
+        "README.pt-BR.md",
+        "SKILL.md"
+      ],
+      "size": 137248
+    },
+    {
+      "id": "hr-onboarding",
+      "name": "hr-onboarding",
+      "category": "Other",
+      "description": "|",
+      "files": [
+        "SKILL.md",
+        "example.html"
+      ],
+      "size": 15788
+    },
+    {
+      "id": "html-ppt",
+      "name": "html-ppt",
+      "category": "Presentations",
+      "description": "HTML PPT Studio \u2014 author professional static HTML presentations in many styles, layouts, and animations, all driven by templates.",
+      "files": [
+        ".clawscan-allow",
+        "LICENSE",
+        "README.md",
+        "README.pt-BR.md",
+        "README.zh-CN.md",
+        "SKILL.md",
+        "templates/animation-showcase.html",
+        "templates/deck.html",
+        "templates/full-decks-index.html",
+        "templates/full-decks/course-module/README.md",
+        "templates/full-decks/course-module/index.html",
+        "templates/full-decks/course-module/style.css",
+        "templates/full-decks/dir-key-nav-minimal/README.md",
+        "templates/full-decks/dir-key-nav-minimal/index.html",
+        "templates/full-decks/dir-key-nav-minimal/style.css",
+        "templates/full-decks/graphify-dark-graph/README.md",
+        "templates/full-decks/graphify-dark-graph/index.html",
+        "templates/full-decks/graphify-dark-graph/style.css",
+        "templates/full-decks/hermes-cyber-terminal/README.md",
+        "templates/full-decks/hermes-cyber-terminal/index.html",
+        "templates/full-decks/hermes-cyber-terminal/style.css",
+        "templates/full-decks/knowledge-arch-blueprint/README.md",
+        "templates/full-decks/knowledge-arch-blueprint/index.html",
+        "templates/full-decks/knowledge-arch-blueprint/style.css",
+        "templates/full-decks/obsidian-claude-gradient/README.md",
+        "templates/full-decks/obsidian-claude-gradient/index.html",
+        "templates/full-decks/obsidian-claude-gradient/style.css",
+        "templates/full-decks/pitch-deck/README.md",
+        "templates/full-decks/pitch-deck/index.html",
+        "templates/full-decks/pitch-deck/style.css",
+        "templates/full-decks/presenter-mode-reveal/README.md",
+        "templates/full-decks/presenter-mode-reveal/index.html",
+        "templates/full-decks/presenter-mode-reveal/style.css",
+        "templates/full-decks/product-launch/README.md",
+        "templates/full-decks/product-launch/index.html",
+        "templates/full-decks/product-launch/style.css",
+        "templates/full-decks/tech-sharing/README.md",
+        "templates/full-decks/tech-sharing/index.html",
+        "templates/full-decks/tech-sharing/style.css",
+        "templates/full-decks/testing-safety-alert/README.md",
+        "templates/full-decks/testing-safety-alert/index.html",
+        "templates/full-decks/testing-safety-alert/style.css",
+        "templates/full-decks/weekly-report/README.md",
+        "templates/full-decks/weekly-report/index.html",
+        "templates/full-decks/weekly-report/style.css",
+        "templates/full-decks/xhs-pastel-card/README.md",
+        "templates/full-decks/xhs-pastel-card/index.html",
+        "templates/full-decks/xhs-pastel-card/style.css",
+        "templates/full-decks/xhs-post/README.md",
+        "templates/full-decks/xhs-post/index.html",
+        "templates/full-decks/xhs-post/style.css",
+        "templates/full-decks/xhs-white-editorial/README.md",
+        "templates/full-decks/xhs-white-editorial/index.html",
+        "templates/full-decks/xhs-white-editorial/style.css",
+        "templates/layout-showcase.html",
+        "templates/single-page/arch-diagram.html",
+        "templates/single-page/big-quote.html",
+        "templates/single-page/bullets.html",
+        "templates/single-page/chart-bar.html",
+        "templates/single-page/chart-line.html",
+        "templates/single-page/chart-pie.html",
+        "templates/single-page/chart-radar.html",
+        "templates/single-page/code.html",
+        "templates/single-page/comparison.html",
+        "templates/single-page/cover.html",
+        "templates/single-page/cta.html",
+        "templates/single-page/diff.html",
+        "templates/single-page/flow-diagram.html",
+        "templates/single-page/gantt.html",
+        "templates/single-page/image-grid.html",
+        "templates/single-page/image-hero.html",
+        "templates/single-page/kpi-grid.html",
+        "templates/single-page/mindmap.html",
+        "templates/single-page/process-steps.html",
+        "templates/single-page/pros-cons.html",
+        "templates/single-page/roadmap.html",
+        "templates/single-page/section-divider.html",
+        "templates/single-page/stat-highlight.html",
+        "templates/single-page/table.html",
+        "templates/single-page/terminal.html",
+        "templates/single-page/thanks.html",
+        "templates/single-page/three-column.html",
+        "templates/single-page/timeline.html",
+        "templates/single-page/toc.html",
+        "templates/single-page/todo-checklist.html",
+        "templates/single-page/two-column.html",
+        "templates/theme-showcase.html"
+      ],
+      "size": 8460598
+    },
+    {
+      "id": "html-ppt-course-module",
+      "name": "html-ppt-course-module",
+      "category": "Presentations",
+      "description": "Online-course / workshop module deck \u2014 warm paper background + Playfair serif, persistent left sidebar of learning objectives, MCQ self-check page.",
+      "files": [
+        "SKILL.md",
+        "example.html"
+      ],
+      "size": 36006
+    },
+    {
+      "id": "html-ppt-dir-key-nav-minimal",
+      "name": "html-ppt-dir-key-nav-minimal",
+      "category": "Presentations",
+      "description": "8 \u9875\u6781\u7b80\u65b9\u5411\u952e keynote \u2014 \u6bcf\u9875\u4e00\u4e2a\u72ec\u7acb\u5355\u8272\u80cc\u666f\uff08\u975b / \u5976 / \u7edb / \u7fe0 / \u7070 / \u7d2b / \u767d / \u70ad\uff09\uff0c\u5404\u81ea\u914d\u8272\uff0c160px display \u6807\u9898 + 4px \u77ed\u7c97 accent \u7ebf\u5206\u9694\u3001\u7bad\u5934 \u2192 \u524d\u7f00\u7684 Mono \u5217\u8868\u3001\u5de6\u4e0b \u2190 \u2192 kbd \u63d0\u793a + \u53f3\u4e0b\u9875\u7801\u3001\u5de8\u5927\u547c\u5438\u7559\u767d\u3002\u9002\u5408\"\u6709\u8bdd\u8981\u8bf4\u4f46\u6ca1\u4ec0\u4e48\u53ef\u770b\"\u7684 keynote\u3001launch\u3001\u516c\u5f00\u6f14\u8bb2\u3002",
+      "files": [
+        "SKILL.md",
+        "example.html"
+      ],
+      "size": 24732
+    },
+    {
+      "id": "html-ppt-graphify-dark-graph",
+      "name": "html-ppt-graphify-dark-graph",
+      "category": "Presentations",
+      "description": "\u6697\u5e95\u77e5\u8bc6\u56fe\u8c31 deck \u2014 #06060c\u2192#0e1020 \u6df1\u591c\u6e10\u53d8 + \u6f02\u6d6e blur orbs\u3001\u5c01\u9762 SVG \u529b\u5bfc\u5411\u56fe\u8c31\u3001\u5f69\u8679\u6e10\u53d8\u6807\u9898\u3001JetBrains Mono \u547d\u4ee4\u884c\u9ad8\u4eae\u3001glass-morphism \u5361\u7247\u3002\u9002\u5408 dev-tool / CLI / \u77e5\u8bc6\u56fe\u8c31 / \u6570\u636e\u53ef\u89c6\u5316\u7684\u53d1\u5e03\u4f1a\uff0c\"AI-native + \u79d1\u5e7b + \u6696\u8272\" \u8c03\u5b50\u3002",
+      "files": [
+        "SKILL.md",
+        "example.html"
+      ],
+      "size": 29930
+    },
+    {
+      "id": "html-ppt-hermes-cyber-terminal",
+      "name": "html-ppt-hermes-cyber-terminal",
+      "category": "Presentations",
+      "description": "\u6697\u7ec8\u7aef honest-review deck \u2014 #0a0c10 \u9ed1\u5e95 + 56px \u8d5b\u535a\u7f51\u683c + CRT \u6697\u89d2 + \u626b\u63cf\u7ebf\u3001\u7a97\u53e3\u7ea2\u7eff\u706f chrome\u3001`$ prompt` \u547d\u4ee4\u884c\u6807\u9898\u3001\u8584\u8377\u7eff #7ed3a4 \u5927\u5b57\u3001JetBrains Mono\u3001stroke-only \u67f1\u72b6\u56fe\u3001blinking \u5149\u6807\u3001\u7425\u73c0/\u7eff/\u7ea2\u4e09\u6863 tag\u3001\u6697\u8272\u4ee3\u7801\u5757\u3002\u9002\u5408 CLI / agent / dev tool \u6d4b\u8bc4\uff08\u542b trace\u3001diff\u3001benchmark\uff09\u3002",
+      "files": [
+        "SKILL.md",
+        "example.html"
+      ],
+      "size": 31284
+    },
+    {
+      "id": "html-ppt-knowledge-arch-blueprint",
+      "name": "html-ppt-knowledge-arch-blueprint",
+      "category": "Presentations",
+      "description": "\u5976\u6cb9\u84dd\u56fe\u67b6\u6784 deck \u2014 \u5976\u6cb9\u7eb8 #F0EAE0 \u5e95\u8272 + \u5355\u4e00\u9508\u7ea2 #B5392A \u9ad8\u4eae\u300148px \u84dd\u56fe\u7f51\u683c mask\u30012px \u9ed1\u8fb9\u786c\u5361\u7247\u3001pipeline \u6b65\u9aa4\u76d2\uff08\u5176\u4e2d\u4e00\u4e2a\u62ac\u9ad8\uff09\u3001\u53f3\u4fa7\u9508\u7ea2 insight callout\u3001Playfair \u886c\u7ebf\u5927\u5b57\u3001SVG \u865a\u7ebf\u53cd\u9988\u73af\u3002\u96f6\u6e10\u53d8\u96f6\u8f6f\u9634\u5f71\uff0c\u8ba4\u771f\u4e14\u5370\u5237\u53cb\u597d\u3002",
+      "files": [
+        "SKILL.md",
+        "example.html"
+      ],
+      "size": 30532
+    },
+    {
+      "id": "html-ppt-obsidian-claude-gradient",
+      "name": "html-ppt-obsidian-claude-gradient",
+      "category": "Presentations",
+      "description": "GitHub \u6697\u7d2b\u6e10\u53d8 deck \u2014 GitHub-dark #0d1117 + \u7d2b\u84dd radial \u73af\u5883\u5149 + 60px \u7f51\u683c mask\u3001\u5c45\u4e2d\u5e03\u5c40\u3001\u7d2b\u8272 pill \u6807\u7b7e\u3001\u4e09\u8272\u6e10\u53d8\u6807\u9898\uff08#a855f7\u2192#60a5fa\u2192#34d399\uff09\u3001GitHub \u98ce\u4ee3\u7801 palette\u3001\u7d2b\u8272\u5de6\u8fb9\u6846\u9ad8\u4eae\u5757\u3002\u9002\u5408\u5f00\u53d1\u8005\u5de5\u4f5c\u6d41 / MCP / Agent / dev tool \u6559\u7a0b\uff0c\u7c7b\u4f3c GitHub Blog / Linear Changelog\u3002",
+      "files": [
+        "SKILL.md",
+        "example.html"
+      ],
+      "size": 27657
+    },
+    {
+      "id": "html-ppt-pitch-deck",
+      "name": "html-ppt-pitch-deck",
+      "category": "Presentations",
+      "description": "Investor-ready 10-slide HTML pitch deck \u2014 white + blue\u2192purple gradient hero, big numbers, traction bar chart, $4.",
+      "files": [
+        "SKILL.md",
+        "example.html"
+      ],
+      "size": 33218
+    },
+    {
+      "id": "html-ppt-presenter-mode-reveal",
+      "name": "html-ppt-presenter-mode-reveal",
+      "category": "Presentations",
+      "description": "\u6f14\u8bb2\u8005\u6a21\u5f0f\u4e13\u7528 deck \u2014 tokyo-night \u9ed8\u8ba4\u4e3b\u9898\uff0c5 \u5957\u4e3b\u9898 T \u952e\u5207\u6362\uff0c\u6bcf\u9875\u5e26 150-300 \u5b57\u9010\u5b57\u7a3f\u793a\u4f8b\uff08<aside class=\"notes\">\uff09\uff0c\u6309 S \u6253\u5f00 popup\uff08CURRENT / NEXT / SCRIPT / TIMER \u56db\u5f20\u78c1\u5438\u5361\u7247\uff09\u3002\u7528\u4e8e\u6280\u672f\u5206\u4eab\u3001\u516c\u5f00\u6f14\u8bb2\u3001\u8bfe\u7a0b\u8bb2\u89e3\uff0c\u6015\u5fd8\u8bcd\u6216\u8981\u63d0\u8bcd\u5668\u7684\u573a\u666f\u3002",
+      "files": [
+        "SKILL.md",
+        "example.html"
+      ],
+      "size": 42033
+    },
+    {
+      "id": "html-ppt-product-launch",
+      "name": "html-ppt-product-launch",
+      "category": "Presentations",
+      "description": "Launch keynote deck \u2014 dark hero + light content, warm orange\u2192peach accent, feature cards, pricing tiers, CTA.",
+      "files": [
+        "SKILL.md",
+        "example.html"
+      ],
+      "size": 32130
+    },
+    {
+      "id": "html-ppt-taste-brutalist",
+      "name": "html-ppt-taste-brutalist",
+      "category": "Presentations",
+      "description": "16:9 HTML deck in tactical-telemetry / CRT-terminal taste.",
+      "files": [
+        "SKILL.md",
+        "example.html"
+      ],
+      "size": 43138
+    },
+    {
+      "id": "html-ppt-taste-editorial",
+      "name": "html-ppt-taste-editorial",
+      "category": "Presentations",
+      "description": "16:9 HTML deck in editorial-minimalist taste.",
+      "files": [
+        "SKILL.md",
+        "example.html"
+      ],
+      "size": 35527
+    },
+    {
+      "id": "html-ppt-tech-sharing",
+      "name": "html-ppt-tech-sharing",
+      "category": "Presentations",
+      "description": "Conference / internal tech-talk deck \u2014 GitHub-dark, JetBrains Mono, terminal code blocks, agenda + Q&A pages.",
+      "files": [
+        "SKILL.md",
+        "example.html"
+      ],
+      "size": 34641
+    },
+    {
+      "id": "html-ppt-testing-safety-alert",
+      "name": "html-ppt-testing-safety-alert",
+      "category": "Presentations",
+      "description": "\u7ea2\u7425\u73c0\u8b66\u793a deck \u2014 \u9876/\u5e95 45\u00b0 \u7ea2\u9ed1 hazard \u6761\u7eb9\u3001\u7ea2\u8272\u5220\u9664\u7ebf\u5426\u5b9a\u6807\u9898\u3001L1/L2/L3 \u7eff/\u7425\u73c0/\u7ea2 tier \u5361\u7247\u3001\u5706\u70b9\u72b6\u6001 alert box\u3001policy-yaml \u4ee3\u7801\u5757\uff08\u7ea2\u5de6\u8fb9\u6846 + bad \u5173\u952e\u8bcd\u9ad8\u4eae\uff09\u3001\u7ea2\u7eff checklist\u3001Q1 \u4e8b\u6545\u5806\u53e0\u67f1\u72b6\u56fe\u3002\u9002\u5408\u5b89\u5168 / \u98ce\u9669 / \u4e8b\u6545\u590d\u76d8 / \u7ea2\u961f / \u4e0a\u7ebf\u524d AI \u8bc4\u5ba1 / policy-as-code\u3002",
+      "files": [
+        "SKILL.md",
+        "example.html"
+      ],
+      "size": 31748
+    },
+    {
+      "id": "html-ppt-weekly-report",
+      "name": "html-ppt-weekly-report",
+      "category": "Presentations",
+      "description": "Team weekly / status-update deck \u2014 corporate clarity, 8-cell KPI grid, shipped list, 8-week bar chart, next-week table.",
+      "files": [
+        "SKILL.md",
+        "example.html"
+      ],
+      "size": 35145
+    },
+    {
+      "id": "html-ppt-xhs-pastel-card",
+      "name": "html-ppt-xhs-pastel-card",
+      "category": "Presentations",
+      "description": "\u67d4\u548c\u9a6c\u5361\u9f99\u6162\u751f\u6d3b deck \u2014 \u5976\u6cb9 #fef8f1 \u5e95 + \u4e09\u4e2a\u67d4\u5149 blob\u3001Playfair \u659c\u4f53\u886c\u7ebf display \u6807\u9898\u6df7 sans \u6b63\u6587\u300128px \u5706\u89d2\u9a6c\u5361\u9f99\u5361\u7247\uff08\u6843 / \u8584\u8377 / \u5929 / \u7d2b / \u67e0 / \u73ab\uff09\u3001Playfair \u659c\u4f53 01-04 \u5e8f\u53f7\u3001SVG donut \u56fe\u3001chip+page \u9876\u680f\u3002\u9002\u5408\u751f\u6d3b\u65b9\u5f0f / \u4e2a\u4eba\u6210\u957f / \u6162\u751f\u6d3b / \u60c5\u7eea\u7c7b\u5185\u5bb9\uff0c\"\u6742\u5fd7\u3001\u624b\u4f5c\u3001\u4e0d\u592a\u79d1\u6280\"\u7684\u611f\u89c9\u3002",
+      "files": [
+        "SKILL.md",
+        "example.html"
+      ],
+      "size": 28757
+    },
+    {
+      "id": "html-ppt-xhs-post",
+      "name": "html-ppt-xhs-post",
+      "category": "Presentations",
+      "description": "\u5c0f\u7ea2\u4e66 / Instagram \u98ce 9 \u9875 3:4 \u7ad6\u7248\u56fe\u6587\uff08810\u00d71080\uff09\u2014 \u6696\u8272 pastel\u3001\u865a\u7ebf sticker \u5361\u7247\u3001\u5e95\u90e8\u9875\u7801\u70b9\u70b9\u3002\u7528\u4e8e\u53d1\u5c0f\u7ea2\u4e66\u56fe\u6587\u3001Instagram carousel\u3001\u54c1\u724c\u79cd\u8349\u5185\u5bb9\u3002",
+      "files": [
+        "SKILL.md",
+        "example.html"
+      ],
+      "size": 33416
+    },
+    {
+      "id": "html-ppt-xhs-white-editorial",
+      "name": "html-ppt-xhs-white-editorial",
+      "category": "Presentations",
+      "description": "\u767d\u5e95\u6742\u5fd7\u98ce deck \u2014 \u7eaf\u767d\u80cc\u666f + \u9876\u90e8 10 \u8272\u5f69\u8679 bar\u300180-110px display \u6807\u9898\u3001\u7d2b\u2192\u84dd\u2192\u7eff\u2192\u6a59\u2192\u7c89\u6e10\u53d8\u6587\u5b57\u3001\u9a6c\u5361\u9f99\u8f6f\u5361\u7247\u7ec4\uff08\u7c89/\u7d2b/\u84dd/\u7eff/\u6a59\uff09\u3001\u9ed1\u5e95\u767d\u5b57 .",
+      "files": [
+        "SKILL.md",
+        "example.html"
+      ],
+      "size": 30305
+    },
+    {
+      "id": "html-ppt-zhangzara-8-bit-orbit",
+      "name": "html-ppt-zhangzara-8-bit-orbit",
+      "category": "Presentations",
+      "description": "|",
+      "files": [
+        "LICENSE",
+        "SKILL.md",
+        "example.html",
+        "template.json"
+      ],
+      "size": 55139
+    },
+    {
+      "id": "html-ppt-zhangzara-biennale-yellow",
+      "name": "html-ppt-zhangzara-biennale-yellow",
+      "category": "Presentations",
+      "description": "|",
+      "files": [
+        "LICENSE",
+        "SKILL.md",
+        "example.html",
+        "template.json"
+      ],
+      "size": 44258
+    },
+    {
+      "id": "html-ppt-zhangzara-block-frame",
+      "name": "html-ppt-zhangzara-block-frame",
+      "category": "Presentations",
+      "description": "|",
+      "files": [
+        "LICENSE",
+        "SKILL.md",
+        "example.html",
+        "template.json"
+      ],
+      "size": 48922
+    },
+    {
+      "id": "html-ppt-zhangzara-blue-professional",
+      "name": "html-ppt-zhangzara-blue-professional",
+      "category": "Presentations",
+      "description": "|",
+      "files": [
+        "LICENSE",
+        "SKILL.md",
+        "example.html",
+        "template.json"
+      ],
+      "size": 49722
+    },
+    {
+      "id": "html-ppt-zhangzara-bold-poster",
+      "name": "html-ppt-zhangzara-bold-poster",
+      "category": "Presentations",
+      "description": "|",
+      "files": [
+        "LICENSE",
+        "SKILL.md",
+        "example.html",
+        "template.json"
+      ],
+      "size": 41024
+    },
+    {
+      "id": "html-ppt-zhangzara-broadside",
+      "name": "html-ppt-zhangzara-broadside",
+      "category": "Presentations",
+      "description": "|",
+      "files": [
+        "LICENSE",
+        "SKILL.md",
+        "example.html",
+        "template.json"
+      ],
+      "size": 80892
+    },
+    {
+      "id": "html-ppt-zhangzara-capsule",
+      "name": "html-ppt-zhangzara-capsule",
+      "category": "Presentations",
+      "description": "|",
+      "files": [
+        "LICENSE",
+        "SKILL.md",
+        "example.html",
+        "template.json"
+      ],
+      "size": 47851
+    },
+    {
+      "id": "html-ppt-zhangzara-cartesian",
+      "name": "html-ppt-zhangzara-cartesian",
+      "category": "Presentations",
+      "description": "|",
+      "files": [
+        "LICENSE",
+        "SKILL.md",
+        "example.html",
+        "template.json"
+      ],
+      "size": 41216
+    },
+    {
+      "id": "html-ppt-zhangzara-cobalt-grid",
+      "name": "html-ppt-zhangzara-cobalt-grid",
+      "category": "Presentations",
+      "description": "|",
+      "files": [
+        "LICENSE",
+        "SKILL.md",
+        "example.html",
+        "template.json"
+      ],
+      "size": 55573
+    },
+    {
+      "id": "html-ppt-zhangzara-coral",
+      "name": "html-ppt-zhangzara-coral",
+      "category": "Presentations",
+      "description": "|",
+      "files": [
+        "LICENSE",
+        "SKILL.md",
+        "example.html",
+        "template.json"
+      ],
+      "size": 53972
+    },
+    {
+      "id": "html-ppt-zhangzara-creative-mode",
+      "name": "html-ppt-zhangzara-creative-mode",
+      "category": "Presentations",
+      "description": "|",
+      "files": [
+        "LICENSE",
+        "SKILL.md",
+        "example.html",
+        "template.json"
+      ],
+      "size": 55039
+    },
+    {
+      "id": "html-ppt-zhangzara-daisy-days",
+      "name": "html-ppt-zhangzara-daisy-days",
+      "category": "Presentations",
+      "description": "|",
+      "files": [
+        "LICENSE",
+        "SKILL.md",
+        "example.html",
+        "template.json"
+      ],
+      "size": 94072
+    },
+    {
+      "id": "html-ppt-zhangzara-editorial-tri-tone",
+      "name": "html-ppt-zhangzara-editorial-tri-tone",
+      "category": "Presentations",
+      "description": "|",
+      "files": [
+        "LICENSE",
+        "SKILL.md",
+        "example.html",
+        "template.json"
+      ],
+      "size": 63011
+    },
+    {
+      "id": "html-ppt-zhangzara-grove",
+      "name": "html-ppt-zhangzara-grove",
+      "category": "Presentations",
+      "description": "|",
+      "files": [
+        "LICENSE",
+        "SKILL.md",
+        "example.html",
+        "template.json"
+      ],
+      "size": 72855
+    },
+    {
+      "id": "html-ppt-zhangzara-long-table",
+      "name": "html-ppt-zhangzara-long-table",
+      "category": "Presentations",
+      "description": "|",
+      "files": [
+        "LICENSE",
+        "SKILL.md",
+        "example.html",
+        "template.json"
+      ],
+      "size": 50411
+    },
+    {
+      "id": "html-ppt-zhangzara-mat",
+      "name": "html-ppt-zhangzara-mat",
+      "category": "Presentations",
+      "description": "|",
+      "files": [
+        "LICENSE",
+        "SKILL.md",
+        "example.html",
+        "template.json"
+      ],
+      "size": 60526
+    },
+    {
+      "id": "html-ppt-zhangzara-monochrome",
+      "name": "html-ppt-zhangzara-monochrome",
+      "category": "Presentations",
+      "description": "|",
+      "files": [
+        "LICENSE",
+        "SKILL.md",
+        "example.html",
+        "template.json"
+      ],
+      "size": 99082
+    },
+    {
+      "id": "html-ppt-zhangzara-neo-grid-bold",
+      "name": "html-ppt-zhangzara-neo-grid-bold",
+      "category": "Presentations",
+      "description": "|",
+      "files": [
+        "LICENSE",
+        "SKILL.md",
+        "example.html",
+        "template.json"
+      ],
+      "size": 81671
+    },
+    {
+      "id": "html-ppt-zhangzara-peoples-platform",
+      "name": "html-ppt-zhangzara-peoples-platform",
+      "category": "Presentations",
+      "description": "|",
+      "files": [
+        "LICENSE",
+        "SKILL.md",
+        "example.html",
+        "template.json"
+      ],
+      "size": 62082
+    },
+    {
+      "id": "html-ppt-zhangzara-pin-and-paper",
+      "name": "html-ppt-zhangzara-pin-and-paper",
+      "category": "Presentations",
+      "description": "|",
+      "files": [
+        "LICENSE",
+        "SKILL.md",
+        "example.html",
+        "template.json"
+      ],
+      "size": 74209
+    },
+    {
+      "id": "html-ppt-zhangzara-pink-script",
+      "name": "html-ppt-zhangzara-pink-script",
+      "category": "Presentations",
+      "description": "|",
+      "files": [
+        "LICENSE",
+        "SKILL.md",
+        "example.html",
+        "template.json"
+      ],
+      "size": 71076
+    },
+    {
+      "id": "html-ppt-zhangzara-playful",
+      "name": "html-ppt-zhangzara-playful",
+      "category": "Presentations",
+      "description": "|",
+      "files": [
+        "LICENSE",
+        "SKILL.md",
+        "example.html",
+        "template.json"
+      ],
+      "size": 49409
+    },
+    {
+      "id": "html-ppt-zhangzara-raw-grid",
+      "name": "html-ppt-zhangzara-raw-grid",
+      "category": "Presentations",
+      "description": "|",
+      "files": [
+        "LICENSE",
+        "SKILL.md",
+        "example.html",
+        "template.json"
+      ],
+      "size": 38362
+    },
+    {
+      "id": "html-ppt-zhangzara-retro-windows",
+      "name": "html-ppt-zhangzara-retro-windows",
+      "category": "Presentations",
+      "description": "|",
+      "files": [
+        "LICENSE",
+        "SKILL.md",
+        "example.html",
+        "template.json"
+      ],
+      "size": 54920
+    },
+    {
+      "id": "html-ppt-zhangzara-retro-zine",
+      "name": "html-ppt-zhangzara-retro-zine",
+      "category": "Presentations",
+      "description": "|",
+      "files": [
+        "LICENSE",
+        "SKILL.md",
+        "example.html",
+        "template.json"
+      ],
+      "size": 39605
+    },
+    {
+      "id": "html-ppt-zhangzara-sakura-chroma",
+      "name": "html-ppt-zhangzara-sakura-chroma",
+      "category": "Presentations",
+      "description": "|",
+      "files": [
+        "LICENSE",
+        "SKILL.md",
+        "example.html",
+        "template.json"
+      ],
+      "size": 63227
+    },
+    {
+      "id": "html-ppt-zhangzara-scatterbrain",
+      "name": "html-ppt-zhangzara-scatterbrain",
+      "category": "Presentations",
+      "description": "|",
+      "files": [
+        "LICENSE",
+        "SKILL.md",
+        "example.html",
+        "template.json"
+      ],
+      "size": 57040
+    },
+    {
+      "id": "html-ppt-zhangzara-signal",
+      "name": "html-ppt-zhangzara-signal",
+      "category": "Presentations",
+      "description": "|",
+      "files": [
+        "LICENSE",
+        "SKILL.md",
+        "example.html",
+        "template.json"
+      ],
+      "size": 96122
+    },
+    {
+      "id": "html-ppt-zhangzara-soft-editorial",
+      "name": "html-ppt-zhangzara-soft-editorial",
+      "category": "Presentations",
+      "description": "|",
+      "files": [
+        "LICENSE",
+        "SKILL.md",
+        "example.html",
+        "template.json"
+      ],
+      "size": 69496
+    },
+    {
+      "id": "html-ppt-zhangzara-stencil-tablet",
+      "name": "html-ppt-zhangzara-stencil-tablet",
+      "category": "Presentations",
+      "description": "|",
+      "files": [
+        "LICENSE",
+        "SKILL.md",
+        "example.html",
+        "template.json"
+      ],
+      "size": 70797
+    },
+    {
+      "id": "html-ppt-zhangzara-studio",
+      "name": "html-ppt-zhangzara-studio",
+      "category": "Presentations",
+      "description": "|",
+      "files": [
+        "LICENSE",
+        "SKILL.md",
+        "example.html",
+        "template.json"
+      ],
+      "size": 66280
+    },
+    {
+      "id": "html-ppt-zhangzara-vellum",
+      "name": "html-ppt-zhangzara-vellum",
+      "category": "Presentations",
+      "description": "|",
+      "files": [
+        "LICENSE",
+        "SKILL.md",
+        "example.html",
+        "template.json"
+      ],
+      "size": 46298
+    },
+    {
+      "id": "hyperframes",
+      "name": "hyperframes",
+      "category": "Other",
+      "description": "Create video compositions, animations, title cards, overlays, captions, voiceovers, audio-reactive visuals, and scene transitions in HyperFrames HTML.",
+      "files": [
+        "SKILL.md",
+        "data-in-motion.md",
+        "house-style.md",
+        "palettes/bold-energetic.md",
+        "palettes/clean-corporate.md",
+        "palettes/dark-premium.md",
+        "palettes/jewel-rich.md",
+        "palettes/monochrome.md",
+        "palettes/nature-earth.md",
+        "palettes/neon-electric.md",
+        "palettes/pastel-soft.md",
+        "palettes/warm-editorial.md",
+        "patterns.md",
+        "visual-styles.md"
+      ],
+      "size": 183409
+    },
+    {
+      "id": "ib-pitch-book",
+      "name": "ib-pitch-book",
+      "category": "Presentations",
+      "description": "|",
+      "files": [
+        "SKILL.md",
+        "example.html"
+      ],
+      "size": 97726
+    },
+    {
+      "id": "image-poster",
+      "name": "image-poster",
+      "category": "Other",
+      "description": "|",
+      "files": [
+        "SKILL.md",
+        "example.html"
+      ],
+      "size": 7136
+    },
+    {
+      "id": "invoice",
+      "name": "invoice",
+      "category": "Other",
+      "description": "|",
+      "files": [
+        "SKILL.md",
+        "example.html"
+      ],
+      "size": 12308
+    },
+    {
+      "id": "kami-deck",
+      "name": "kami-deck",
+      "category": "Presentations",
+      "description": ">",
+      "files": [
+        "README.md",
+        "SKILL.md",
+        "example.html"
+      ],
+      "size": 43353
+    },
+    {
+      "id": "kami-landing",
+      "name": "kami-landing",
+      "category": "Web Pages",
+      "description": ">",
+      "files": [
+        "README.md",
+        "SKILL.md",
+        "example.html"
+      ],
+      "size": 32497
+    },
+    {
+      "id": "kanban-board",
+      "name": "kanban-board",
+      "category": "Other",
+      "description": "|",
+      "files": [
+        "SKILL.md",
+        "example.html"
+      ],
+      "size": 18065
+    },
+    {
+      "id": "last30days",
+      "name": "last30days",
+      "category": "Other",
+      "description": "|",
+      "files": [
+        "LICENSE",
+        "SKILL.md"
+      ],
+      "size": 865372
+    },
+    {
+      "id": "live-artifact",
+      "name": "live-artifact",
+      "category": "Other",
+      "description": "|",
+      "files": [
+        "SKILL.md"
+      ],
+      "size": 570774
+    },
+    {
+      "id": "live-dashboard",
+      "name": "live-dashboard",
+      "category": "Dashboards",
+      "description": "|",
+      "files": [
+        "SKILL.md",
+        "example.html"
+      ],
+      "size": 97560
+    },
+    {
+      "id": "magazine-poster",
+      "name": "magazine-poster",
+      "category": "Other",
+      "description": "|",
+      "files": [
+        "SKILL.md",
+        "example.html"
+      ],
+      "size": 12136
+    },
+    {
+      "id": "meeting-notes",
+      "name": "meeting-notes",
+      "category": "Other",
+      "description": "|",
+      "files": [
+        "SKILL.md",
+        "example.html"
+      ],
+      "size": 13302
+    },
+    {
+      "id": "mobile-app",
+      "name": "mobile-app",
+      "category": "Mobile",
+      "description": "|",
+      "files": [
+        "SKILL.md",
+        "example.html"
+      ],
+      "size": 43663
+    },
+    {
+      "id": "mobile-onboarding",
+      "name": "mobile-onboarding",
+      "category": "Mobile",
+      "description": "|",
+      "files": [
+        "SKILL.md",
+        "example.html"
+      ],
+      "size": 10481
+    },
+    {
+      "id": "motion-frames",
+      "name": "motion-frames",
+      "category": "Other",
+      "description": "|",
+      "files": [
+        "SKILL.md",
+        "example.html"
+      ],
+      "size": 12096
+    },
+    {
+      "id": "open-design-landing",
+      "name": "open-design-landing",
+      "category": "Web Pages",
+      "description": ">",
+      "files": [
+        "README.md",
+        "SKILL.md",
+        "example.html",
+        "inputs.example.json",
+        "schema.ts",
+        "styles.css"
+      ],
+      "size": 23127654
+    },
+    {
+      "id": "open-design-landing-deck",
+      "name": "open-design-landing-deck",
+      "category": "Web Pages",
+      "description": ">",
+      "files": [
+        "README.md",
+        "SKILL.md",
+        "example.html",
+        "inputs.example.json",
+        "schema.ts"
+      ],
+      "size": 141321
+    },
+    {
+      "id": "orbit-general",
+      "name": "orbit-general",
+      "category": "Other",
+      "description": "|",
+      "files": [
+        "SKILL.md",
+        "example.html"
+      ],
+      "size": 60173
+    },
+    {
+      "id": "orbit-github",
+      "name": "orbit-github",
+      "category": "Other",
+      "description": "|",
+      "files": [
+        "SKILL.md",
+        "example.html"
+      ],
+      "size": 34514
+    },
+    {
+      "id": "orbit-gmail",
+      "name": "orbit-gmail",
+      "category": "Other",
+      "description": "|",
+      "files": [
+        "SKILL.md",
+        "example.html"
+      ],
+      "size": 31790
+    },
+    {
+      "id": "orbit-linear",
+      "name": "orbit-linear",
+      "category": "Other",
+      "description": "|",
+      "files": [
+        "SKILL.md",
+        "example.html"
+      ],
+      "size": 33996
+    },
+    {
+      "id": "orbit-notion",
+      "name": "orbit-notion",
+      "category": "Other",
+      "description": "|",
+      "files": [
+        "SKILL.md",
+        "example.html"
+      ],
+      "size": 24348
+    },
+    {
+      "id": "pm-spec",
+      "name": "pm-spec",
+      "category": "Other",
+      "description": "|",
+      "files": [
+        "SKILL.md",
+        "example.html"
+      ],
+      "size": 15846
+    },
+    {
+      "id": "pricing-page",
+      "name": "pricing-page",
+      "category": "Web Pages",
+      "description": "|",
+      "files": [
+        "SKILL.md",
+        "example.html"
+      ],
+      "size": 9964
+    },
+    {
+      "id": "replit-deck",
+      "name": "replit-deck",
+      "category": "Presentations",
+      "description": "|",
+      "files": [
+        "SKILL.md"
+      ],
+      "size": 179628
+    },
+    {
+      "id": "saas-landing",
+      "name": "saas-landing",
+      "category": "Web Pages",
+      "description": "|",
+      "files": [
+        "SKILL.md",
+        "example.html"
+      ],
+      "size": 12277
+    },
+    {
+      "id": "simple-deck",
+      "name": "simple-deck",
+      "category": "Presentations",
+      "description": "|",
+      "files": [
+        "SKILL.md",
+        "example.html"
+      ],
+      "size": 39857
+    },
+    {
+      "id": "social-carousel",
+      "name": "social-carousel",
+      "category": "Social Media",
+      "description": "|",
+      "files": [
+        "SKILL.md",
+        "example.html"
+      ],
+      "size": 13903
+    },
+    {
+      "id": "social-media-dashboard",
+      "name": "social-media-dashboard",
+      "category": "Social Media",
+      "description": "|",
+      "files": [
+        "SKILL.md",
+        "example.html"
+      ],
+      "size": 57498
+    },
+    {
+      "id": "social-media-matrix-tracker-template",
+      "name": "social-media-matrix-tracker-template",
+      "category": "Social Media",
+      "description": "|",
+      "files": [
+        "SKILL.md",
+        "example.html"
+      ],
+      "size": 132865
+    },
+    {
+      "id": "sprite-animation",
+      "name": "sprite-animation",
+      "category": "Other",
+      "description": "|",
+      "files": [
+        "SKILL.md",
+        "example.html"
+      ],
+      "size": 17752
+    },
+    {
+      "id": "team-okrs",
+      "name": "team-okrs",
+      "category": "Other",
+      "description": "|",
+      "files": [
+        "SKILL.md",
+        "example.html"
+      ],
+      "size": 13367
+    },
+    {
+      "id": "trading-analysis-dashboard-template",
+      "name": "trading-analysis-dashboard-template",
+      "category": "Dashboards",
+      "description": "|",
+      "files": [
+        "SKILL.md",
+        "example.html"
+      ],
+      "size": 27215
+    },
+    {
+      "id": "tweaks",
+      "name": "tweaks",
+      "category": "Other",
+      "description": "|",
+      "files": [
+        "SKILL.md",
+        "example.html"
+      ],
+      "size": 50797
+    },
+    {
+      "id": "video-shortform",
+      "name": "video-shortform",
+      "category": "Other",
+      "description": "|",
+      "files": [
+        "SKILL.md",
+        "example.html"
+      ],
+      "size": 8040
+    },
+    {
+      "id": "waitlist-page",
+      "name": "waitlist-page",
+      "category": "Web Pages",
+      "description": "|",
+      "files": [
+        "SKILL.md",
+        "example.html"
+      ],
+      "size": 42533
+    },
+    {
+      "id": "web-prototype",
+      "name": "web-prototype",
+      "category": "Web Pages",
+      "description": "|",
+      "files": [
+        "SKILL.md",
+        "example.html"
+      ],
+      "size": 39705
+    },
+    {
+      "id": "web-prototype-taste-brutalist",
+      "name": "web-prototype-taste-brutalist",
+      "category": "Web Pages",
+      "description": "Swiss industrial-print web prototype.",
+      "files": [
+        "SKILL.md",
+        "example.html"
+      ],
+      "size": 25488
+    },
+    {
+      "id": "web-prototype-taste-editorial",
+      "name": "web-prototype-taste-editorial",
+      "category": "Web Pages",
+      "description": "Editorial-minimalist web prototype.",
+      "files": [
+        "SKILL.md",
+        "example.html"
+      ],
+      "size": 21533
+    },
+    {
+      "id": "web-prototype-taste-soft",
+      "name": "web-prototype-taste-soft",
+      "category": "Web Pages",
+      "description": "Apple-tier soft web prototype.",
+      "files": [
+        "SKILL.md",
+        "example.html"
+      ],
+      "size": 28365
+    },
+    {
+      "id": "weekly-update",
+      "name": "weekly-update",
+      "category": "Other",
+      "description": "|",
+      "files": [
+        "SKILL.md",
+        "example.html"
+      ],
+      "size": 18033
+    },
+    {
+      "id": "wireframe-sketch",
+      "name": "wireframe-sketch",
+      "category": "Other",
+      "description": "|",
+      "files": [
+        "SKILL.md",
+        "example.html"
+      ],
+      "size": 19593
+    },
+    {
+      "id": "x-research",
+      "name": "x-research",
+      "category": "Other",
+      "description": "|",
+      "files": [
+        "SKILL.md"
+      ],
+      "size": 3920
+    }
+  ]
+}
